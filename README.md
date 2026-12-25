@@ -1,6 +1,9 @@
+readme is not updated!!!!
+meta3em is prism with meta 3 firmware + up to date update
+
 ![Prism](img/prism_banner.png)
 
-[![Support Prism on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Prism-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/mixid_mbb)
+[![Support Prism on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Prism-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/mixid_mbb) credit him cuz he cool💝 (im dont have support yet)
 
 Prism is an experimental Horizon OS emulator for Windows PCs. It aims to run Meta's own Horizon
 OS system software (the home environment, system UI, panels and apps) on a PC, in a desktop window
